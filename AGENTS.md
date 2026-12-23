@@ -91,6 +91,7 @@ swiftlint lint --strict
 
 - 改完后运行以上检查；CI 也会运行它们，失败就要修复。没有执行的项要明确说明。
 - 修改 public starter API 时，同步更新并测试 `Examples/StarterExample`。
+- 示例测试按目录名识别依赖，仓库目录必须叫 `swiftui-ai-starter`，否则会报 `unknown package`。
 - 新增规则时同步补脚本或 CI，不只写文档。
 - 并发级别、最低 iOS 版本、Swift 版本、Debug/Release 差异要在工程配置或文档中可见（`docs/engineering-baseline.md`）。
 
